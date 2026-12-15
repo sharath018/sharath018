@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 300" width="1000" height="300" role="img" aria-label="Sharath Kumar, Software Engineer">
+  <defs>
+    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#000" opacity=".35"/></pattern>
+    <radialGradient id="glow" cx="88%" cy="100%" r="70%"><stop offset="0" stop-color="#8c0c16" stop-opacity=".55"/><stop offset="1" stop-color="#8c0c16" stop-opacity="0"/></radialGradient>
+    <style>
+      text { font-family: 'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, 'DejaVu Sans Mono', monospace; }
+      .cur { animation: blink 1.1s steps(1) infinite; }
+      @keyframes blink { 50% { opacity: 0; } }
+    </style>
+  </defs>
+  <rect width="1000" height="300" fill="#050505"/>
+  <rect width="1000" height="300" fill="url(#glow)"/>
+  <rect width="1000" height="300" fill="url(#scan)"/>
+  <text x="48" y="58" font-size="17" fill="#8fc2a2">guest@github:~$ whoami</text>
+  <text x="48" y="150" font-size="92" font-weight="800" fill="#e8e5df" letter-spacing="-5">SHARATH</text>
+  <text x="48" y="238" font-size="92" font-weight="800" fill="#e01f2a" letter-spacing="-5">KUMAR<tspan class="cur" fill="#f0474e">_</tspan></text>
+  <text x="952" y="66" font-size="17" fill="#a3a19c" text-anchor="end">Software Engineer</text>
+  <text x="952" y="92" font-size="14" fill="#6f6d68" text-anchor="end">Python · Go · AI agents · Backend systems</text>
+</svg>
