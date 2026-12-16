@@ -21,12 +21,20 @@ When something breaks, I don't guess. I reproduce it below the screen, read unti
 - **Reliability.** Terraform for alarms, structured error logging, and incident tickets that raise themselves.
 - **AI-assisted engineering.** Claude Code skills and agent workflows, with every result read and verified by me.
 
-I'm a Software Engineer at eSentire (via EZEU), working remotely since August 2025.
+## Experience
+
+| When | Role |
+| --- | --- |
+| Jun 2026 to present | **Software Engineer**, eSentire |
+| Apr to May 2026 | **Associate Software Engineer**, EZEU: a hospital management platform, mostly infrastructure |
+| Aug 2025 to Apr 2026 | **Associate Software Engineer** (contractor via EZEU), eSentire |
+| Feb to Jul 2025 | **Software Engineer Intern**, EZEU |
 
 ## Work I can talk about
 
 | Project | What it is |
 | --- | --- |
+| **[Hospital management platform](https://hms.ezeu.in/)** | Staging and client-production delivery on Google Cloud, database backup and restore, Nginx and TLS, multi-tenant sign-in with roles and two-factor authentication. The code is private. |
 | **Multi-tenant SaaS platform** | An internship project. I designed the architecture and owned the Go backend: JWT sign-in, tenant-scoped roles, Razorpay payments, Go SMTP email with Kafka-queued notifications, audit logging, and PDF, Excel and CSV reports. The repository is private. |
 | **Green doesn't mean it works** | Redesigning connection tests so a green result proves the permissions work, not just the login. |
 | **One form, five hundred tools** | The data-driven integration framework above, and the Claude skills that generated more than 400 integrations. |
@@ -40,7 +48,7 @@ The write-ups are on my [portfolio](https://sharath-dev.netlify.app). Most of th
 
 **Backend** &nbsp; `Flask` `Gin` `GORM` `REST / OpenAPI` `PostgreSQL` `Redis` `Kafka`
 
-**Cloud and delivery** &nbsp; `AWS (Lambda, S3, SQS, CloudWatch, EKS)` `Terraform` `Docker` `GitHub Actions` `Grafana`
+**Cloud and delivery** &nbsp; `AWS (Lambda, S3, SQS, CloudWatch, EKS)` `Terraform` `Google Cloud` `Nginx` `Docker` `GitHub Actions` `Grafana`
 
 **Frontend** &nbsp; `Vue 3` `Pinia` `Tailwind`
 
